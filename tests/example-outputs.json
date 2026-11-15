@@ -1,0 +1,12 @@
+{
+  "src/01-execution-context/call-stack.js": "global:start > outer:enter > inner:enter > inner:exit > outer:exit > global:end\nfactorials: 120 120\noverflow: RangeError\nstack includes inner: true",
+  "src/02-scope-hoisting/scope-and-tdz.js": "[\"module\",\"outer\",\"caller\",\"block\",\"function\"]\n[null,\"ready\",\"callable\",\"TypeError\",\"later\"]\nTDZ: ReferenceError\n[1,\"TypeError\",false]",
+  "src/03-closures/closure-counter.js": "independent counters: 1 11 1\nfactory: 12\nloops: [[3,3,3],[0,1,2]]\nmemoized: 16 16\nasync closure: retained\nreleased: null",
+  "src/04-this-prototypes/binding-and-inheritance.js": "plain and arrow undefined: true true\n[\"Hello Ada\",\"Hello Lin\",\"Hello Grace\",\"Hello Ada\",\"Ada\",\"TypeError\"]\nHello Ada\nRex: woof",
+  "src/05-async-javascript/promise-combinators.js": "[\"sync\",\"after scheduling\",\"then:3\",\"await:6\",\"caught:offline\"]\n{\"all\":[\"profile\",\"orders\"],\"settled\":[\"fulfilled\",\"rejected\"],\"race\":\"first\",\"any\":\"success\"}",
+  "src/06-event-loop/io-and-starvation.js": "I/O: [\"io\",\"immediate\",\"timeout\"]\nbounded starvation: [\"sync\",\"microtask\",\"microtask\",\"microtask\",\"timer\"]\nblocking: {\"events\":[\"cpu:done\",\"timer\"],\"sum\":4999950000}",
+  "src/06-event-loop/scheduling.cjs": "sync\nnextTick\npromise\nmicrotask",
+  "src/06-event-loop/scheduling.js": "sync\npromise\nmicrotask\nnextTick",
+  "src/07-objects-memory/references-and-cloning.js": "{\"primitive\":1,\"copied\":2,\"aliasSame\":true,\"shallowSame\":false,\"original\":2,\"deep\":1}\n[true,false,false,true,false]\nweak metadata: private true\nstrong cache after release: 0",
+  "src/08-practical-utilities/utilities.js": "debounce: latest\nthrottle: 1 undefined\nonce: 42 42\nmemoize: 16\nretry: ok\nmapLimit: [2,4,6]\nevent: hello\ncompose: 7"
+}
