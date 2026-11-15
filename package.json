@@ -1,0 +1,22 @@
+{
+  "name": "javascript-execution-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Runnable JavaScript execution experiments and interview exercises",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "examples": "node scripts/run-examples.js",
+    "check": "npm run lint && npm run format:check && npm test && npm run examples"
+  },
+  "devDependencies": {
+    "eslint": "^10.15.0",
+    "prettier": "^3.6.2"
+  }
+}
