@@ -22,3 +22,5 @@ A clean lockfile install succeeded. An attempted offline reinstall using an empt
 GitHub Actions execution is separate from local validation. The workflow uses [checkout](https://github.com/actions/checkout) and [setup-node](https://github.com/actions/setup-node) and runs the same install and combined checks on hosted runners. Check the repository's Actions page for remote results after pushing.
 
 No claim is made about production use, performance improvements, personal mastery, or exhaustive security analysis. Dependency audit results describe that invocation only.
+
+The first remote run passed on Linux but exposed CRLF checkout conversion on Windows. A repository-wide LF rule in .gitattributes fixes the mismatch with Prettier; the follow-up commit preserves the original milestone history.
